@@ -1,0 +1,36 @@
+.recommanded{
+    flex-basis: 29%;
+  
+}
+.side-video-list{
+    display:flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+.side-video-list img{
+    flex-basis: 49%;
+    width: 50%;
+
+}
+.vid-info h4{
+font-size: 14px;
+margin-bottom: 5px;
+}
+.vid-info{
+flex-basis: 49%;
+}
+@media (max-width:900px) {
+    .recommanded{
+        flex-basis: 100%;
+    }
+    .side-video-list{
+        flex-direction: column;
+    }
+    .side-video-list img{
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .vid-info{
+        flex-basis: 100%;
+    }
+}

@@ -1,0 +1,35 @@
+{
+	"folders": [
+		{
+			"path": "../../assets"
+		},
+		{
+			"path": ".."
+		},
+		{
+			"path": "../feed"
+		},
+		{
+			"path": "../Navbar"
+		},
+		{
+			"path": "../playvidio"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../sidebar"
+		},
+		{
+			"path": "../../pages"
+		},
+		{
+			"path": "../../pages/Home"
+		},
+		{
+			"path": "../../pages/Vidio"
+		}
+	],
+	"settings": {}
+}

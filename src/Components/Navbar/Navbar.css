@@ -1,0 +1,84 @@
+/* 1. Sabse pehle flex utility class add karein */
+.flex-div {
+    display: flex;
+    align-items: center;
+}
+
+/* Nav selector ko sahi kiya */
+nav {
+    padding: 10px 2%;
+    background-color: white;
+    justify-content: space-between;        
+    position: sticky;
+    top: 0; 
+    z-index: 10;
+    box-shadow: 0px 1px 5px rgba(0, 0, 0, 0.1);
+}
+
+.nav-left .menu-icon {
+    width: 22px;
+    margin-right: 25px;
+    cursor: pointer; /* Isse menu par hover karne par hand icon dikhega */
+}
+
+.nav-left .logo {
+    width: 130px;
+}
+
+.nav-middle .search-box {
+    border: 1px solid rgb(92, 88, 88);
+    margin-right: 15px;
+    border-radius: 25px;
+    padding: 8px 12px;
+}
+
+.nav-middle .search-box input {
+    border: none;       
+    outline: none;
+    background: transparent;
+    width: 400px;
+}
+
+.nav-middle .search-box img {
+    width: 15px;
+}
+
+.nav-right img {
+    width: 25px;
+    margin-right: 25px;
+}    
+
+.nav-right .user-icon {
+    width: 35px;
+    border-radius: 50%;
+}
+
+/* Responsive Media Query */
+@media (max-width: 900px) {
+    /* Agar aap menu-icon ko normal screen par chupati hain toh yahan block karein, 
+       otherwise iski yahan zarurat nahi hai agar wo hamesha dikhana hai */
+    .nav-left .menu-icon {
+        display: none; /* Agar aap chahte hain ki menu icon mobile par hi dikhe toh isse block kar dein */
+    }
+    
+    .nav-right img {
+        display: none;
+    }
+    
+    .nav-right .user-icon {
+        display: block;
+        width: 30px;
+    }
+    
+    .logo {
+        width: 90px;
+    }
+    
+    .nav-middle .search-box {
+        width: 150px; /* Thoda size badhaya taaki input box overflow na kare */
+    }
+    
+    .nav-middle .search-box input {
+        width: 100%; /* Input responsive ho jaye */
+    }
+}
