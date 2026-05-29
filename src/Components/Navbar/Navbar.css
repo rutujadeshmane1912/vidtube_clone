@@ -1,10 +1,10 @@
-/* 1. Sabse pehle flex utility class add karein */
+
 .flex-div {
     display: flex;
     align-items: center;
 }
 
-/* Nav selector ko sahi kiya */
+
 nav {
     padding: 10px 2%;
     background-color: white;
@@ -18,7 +18,7 @@ nav {
 .nav-left .menu-icon {
     width: 22px;
     margin-right: 25px;
-    cursor: pointer; /* Isse menu par hover karne par hand icon dikhega */
+    cursor: pointer; 
 }
 
 .nav-left .logo {
@@ -53,12 +53,11 @@ nav {
     border-radius: 50%;
 }
 
-/* Responsive Media Query */
+
 @media (max-width: 900px) {
-    /* Agar aap menu-icon ko normal screen par chupati hain toh yahan block karein, 
-       otherwise iski yahan zarurat nahi hai agar wo hamesha dikhana hai */
+    
     .nav-left .menu-icon {
-        display: none; /* Agar aap chahte hain ki menu icon mobile par hi dikhe toh isse block kar dein */
+        display: none; 
     }
     
     .nav-right img {
@@ -75,10 +74,10 @@ nav {
     }
     
     .nav-middle .search-box {
-        width: 150px; /* Thoda size badhaya taaki input box overflow na kare */
+        width: 150px; 
     }
     
     .nav-middle .search-box input {
-        width: 100%; /* Input responsive ho jaye */
+        width: 100%; 
     }
 }
